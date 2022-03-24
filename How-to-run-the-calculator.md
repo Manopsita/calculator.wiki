@@ -1,5 +1,5 @@
 Follow the mentioned steps to use this calculator
-
+![Sample output](https://github.com/Manopsita/calculator/raw/dev/assets/Steps.png)
 **Step 1**
 Enter two number when prompted. Both the numbers should be on separate lines.
 
