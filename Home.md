@@ -1,1 +1,2 @@
-Welcome to the calculator wiki!
+Welcome to the calculator app. This app allows user to do basic arithmetic calculations on a console app.
+To learn more about how to run this app please click [this](https://github.com/Manopsita/calculator/wiki/How-to-run-the-calculator) link
